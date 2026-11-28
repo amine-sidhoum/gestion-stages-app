@@ -1,0 +1,206 @@
+.services-page {
+    padding: 20px;
+}
+
+.stagiaires-header {
+    margin-bottom: 25px;
+}
+
+.stagiaires-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.stagiaires-subtitle {
+    color: #666;
+    font-size: 14px;
+}
+
+.success-alert {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 12px 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border: 1px solid #c3e6cb;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.service-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    position: relative;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border-color: #cbd5e1;
+}
+
+/* Container dyal les icones f l9ent */
+.service-card-actions {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+/* Style dyal l'icone d'édition */
+.btn-edit-icon {
+    color: #64748b;
+    background: #f1f5f9;
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-edit-icon:hover {
+    background: #e2e8f0;
+    color: #0f172a;
+}
+
+/* Style dyal l'icone de suppression (corbeille) */
+.btn-delete-icon {
+    background: #fef2f2;
+    color: #ef4444;
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-delete-icon:hover {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.service-card-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.service-avatar {
+    width: 48px;
+    height: 48px;
+    background: #e0e7ff;
+    color: #3730a3;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.service-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1e293b;
+    margin: 0 0 4px 0;
+}
+
+.service-resp {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.service-card-body {
+    border-top: 1px solid #f1f5f9;
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.service-info-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #475569;
+}
+
+.service-count-active {
+    color: #16a34a;
+}
+
+.add-card-box {
+    border: 2px dashed #cbd5e1;
+    background: #fafafa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 120px;
+}
+
+.add-card-box:hover {
+    border-color: #3730a3;
+    background: #f8fafc;
+}
+
+.add-card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.add-plus-icon {
+    width: 48px;
+    height: 48px;
+    background: #e0e7ff;
+    color: #3730a3;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+    transition: transform 0.2s ease;
+}
+
+.add-card-box:hover .add-plus-icon {
+    transform: scale(1.1);
+}
+
+.add-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1e293b;
+    margin: 0 0 4px 0;
+}
+
+.add-subtitle {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0;
+}

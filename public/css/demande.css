@@ -1,0 +1,190 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f5f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 16px;
+    color: #24272b;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 680px;
+    background: #ffffff;
+    border: 1px solid #dcdfe3;
+    border-radius: 10px;
+    padding: 40px 44px 36px;
+}
+
+.badge {
+    text-align: center;
+    font-size: 21px;
+    font-weight: 600;
+    color: #24272b;
+    margin: 0 0 6px;
+    letter-spacing: 0.2px;
+}
+
+.badge::after {
+    content: "";
+    display: block;
+    width: 46px;
+    height: 2px;
+    margin: 16px auto 28px;
+    background-color: #b6bac0;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 20px;
+}
+
+.form-group:has(textarea),
+.form-group:has(input[type="file"]) {
+    grid-column: 1 / -1;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #4b4f56;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 13px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #24272b;
+    background-color: #ffffff;
+    border: 1px solid #c7cbd1;
+    border-radius: 6px;
+    transition: border-color 0.15s ease;
+}
+
+.form-group textarea {
+    min-height: 88px;
+    resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #9a9ea5;
+}
+
+.form-group input:hover,
+.form-group select:hover,
+.form-group textarea:hover {
+    border-color: #9a9ea5;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #24272b;
+}
+
+.form-group select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%234b4f56'%3E%3Cpath fill-rule='evenodd' d='M5.23 7.21a.75.75 0 011.06.02L10 11.293l3.71-4.06a.75.75 0 111.08 1.04l-4.25 4.65a.75.75 0 01-1.08 0l-4.25-4.65a.75.75 0 01.02-1.06z' clip-rule='evenodd'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 15px;
+    padding-right: 34px;
+    cursor: pointer;
+}
+
+.form-group input[type="file"] {
+    padding: 9px 13px;
+    cursor: pointer;
+}
+
+.form-group input[type="file"]::file-selector-button {
+    margin-right: 14px;
+    padding: 7px 13px;
+    border: 1px solid #c7cbd1;
+    border-radius: 5px;
+    background: #f4f5f7;
+    color: #4b4f56;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.form-group input[type="file"]::file-selector-button:hover {
+    background: #e9eaec;
+}
+
+.form-group input[type="date"] {
+    cursor: pointer;
+}
+
+.submit-btn,
+.cancel-btn {
+    grid-column: 1 / -1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 6px;
+    padding: 12px 20px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.submit-btn {
+    margin-top: 6px;
+    border: 1px solid #24272b;
+    color: #ffffff;
+    background-color: #24272b;
+}
+
+.submit-btn:hover {
+    background-color: #3a3e45;
+}
+
+.cancel-btn {
+    background: #ffffff;
+    color: #4b4f56;
+    border: 1px solid #c7cbd1;
+}
+
+.cancel-btn:hover {
+    background: #f4f5f7;
+    border-color: #9a9ea5;
+}
+
+@media (max-width: 640px) {
+    .form-container {
+        padding: 28px 22px 26px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    .badge {
+        font-size: 19px;
+    }
+}
