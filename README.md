@@ -91,6 +91,4 @@ npm run electron
 - **Vite and Tailwind CSS** manage and optimize the frontend assets.
 - **Electron** (`electron.cjs`) packages the application into a dedicated desktop window for direct use on a computer.
 
-## Author
 
-**Mohammed Amine Sidhoum**
