@@ -1,60 +1,60 @@
-# Gestion des Stages et Stagiaires
+# Internship and Trainee Management System
 
-## Présentation
+## Overview
 
-**Gestion des Stages et Stagiaires** est une application de gestion des demandes de stage, des stagiaires, des services d'accueil et des périodes de stage, développée avec **Laravel** et des interfaces **HTML et CSS** (avec **Tailwind CSS** et **Vite**), puis encapsulée en application de bureau via **Electron**.
+**Internship and Trainee Management System** is a desktop application designed to manage internship applications, trainees, host departments, and internship periods. It is developed using **Laravel**, with **HTML and CSS** interfaces (powered by **Tailwind CSS** and **Vite**), and packaged as a desktop application using **Electron**.
 
-Le projet réunit la logique métier et la gestion des données avec une fenêtre bureau dédiée afin de centraliser le suivi administratif des stages.
+The project combines business logic and data management within a dedicated desktop window, providing a centralized solution for administrative internship management.
 
-L'objectif est de faciliter le traitement des demandes, l'organisation des services, le suivi des stagiaires et l'exécution de l'application dans un environnement bureau pratique.
+Its main goal is to simplify application processing, department organization, trainee monitoring, and the execution of the system in a practical desktop environment.
 
-## Fonctionnalités
+## Features
 
-- Authentification administrateur (connexion et déconnexion) et gestion des paramètres du compte (nom et mot de passe).
-- Gestion des demandes de stage : soumission de demandes (avec possibilité d'ajouter un CV), recherche par CNE ou code Massar, filtrage par statut ou service, acceptation, refus, réinitialisation en attente, masquage et restauration.
-- Gestion des stagiaires : consultation, recherche par CNE ou Massar, filtrage (en cours, terminé, par service), mise à jour automatique de l'état (`En cours` / `Terminé`) selon la date de fin, détection des anciens stagiaires, modification des données, masquage/restauration et vue d'impression (`print-demande`).
-- Gestion des services : ajout, modification, suppression, consultation détaillée d'un service (stagiaires et demandes en attente associés) et suivi du nombre de stagiaires en cours.
-- Tableau de bord : affichage des compteurs (demandes en attente, stagiaires en cours, services).
-- Exécution dans une fenêtre bureau via Electron.
+- **Administrator Authentication:** Login, logout, and account settings management (name and password).
+- **Internship Application Management:** Submit internship applications (with optional CV upload), search by CNE or Massar code, filter by status or department, accept or reject applications, reset their status to pending, hide, and restore applications.
+- **Trainee Management:** View and search trainees by CNE or Massar code, filter by status (ongoing or completed) or department, automatically update internship status (`Ongoing` / `Completed`) based on the end date, identify former trainees, edit trainee information, hide and restore records, and access printable views (`print-demande`).
+- **Department Management:** Add, edit, delete, and view department details, including associated trainees and pending applications, as well as monitor the number of ongoing trainees.
+- **Dashboard:** Display key statistics, including pending applications, ongoing trainees, and departments.
+- **Desktop Application:** Run the system in a dedicated desktop window using Electron.
 
-## Technologies et versions
+## Technologies and Versions
 
-### Backend et logique métier
+### Backend and Business Logic
 - PHP ^8.2
 - Laravel ^12.0
-- Base de données configurée via `.env`
+- Database configured through `.env`
 
-### Interfaces utilisateur
-- HTML et CSS
+### User Interface
+- HTML and CSS
 - Tailwind CSS ^4.0.0
 - Vite ^7.0.7
 
-### Application Desktop
+### Desktop Application
 - Electron (`electron.cjs`) ^44.3.0
-- Electron Builder ^26.15.3 (version du projet : `1.0.0`)
+- Electron Builder ^26.15.3 (Project version: `1.0.0`)
 
-## Prérequis
+## Prerequisites
 
-Avant de lancer le projet, assurez-vous d'avoir installé :
+Make sure the following tools are installed before running the project:
 
-- PHP ^8.2 et Composer.
-- Node.js et npm.
-- Une base de données configurée dans le fichier `.env`.
+- PHP ^8.2 and Composer
+- Node.js and npm
+- A database configured in the `.env` file
 
-## Installation et lancement
+## Installation and Setup
 
-### 1. Cloner le dépôt
+### 1. Clone the Repository
 
-Ouvrez un terminal et clonez le projet :
+Open a terminal and clone the project:
 
 ```bash
-git clone [https://github.com/amine-sidhoum/gestion-stages-app.git](https://github.com/amine-sidhoum/gestion-stages-app.git)
+git clone https://github.com/amine-sidhoum/gestion-stages-app.git
 cd gestion-stages-app
 ```
 
-### 2. Installer les dépendances et préparer l'environnement
+### 2. Install Dependencies and Configure the Environment
 
-Installez les dépendances PHP et Node.js :
+Install PHP and Node.js dependencies:
 
 ```bash
 composer install
@@ -65,34 +65,32 @@ php artisan migrate
 npm install
 ```
 
-### 3. Lancer l'application
+### 3. Run the Application
 
-Lancez le serveur Laravel :
+Start the Laravel development server:
 
 ```bash
 php artisan serve
 ```
 
-Dans un autre terminal, démarrez Vite :
+In another terminal, start Vite:
 
 ```bash
 npm run dev
 ```
 
-Ouvrez ensuite l'application bureau Electron :
+Then launch the Electron desktop application:
 
 ```bash
 npm run electron
 ```
 
-## Principe de fonctionnement
+## How It Works
 
-Laravel gère l'authentification, les routes, les contrôleurs, les modèles, la validation des données, l'upload des CV et les vues HTML/CSS.
+- **Laravel** handles authentication, routes, controllers, models, data validation, CV uploads, and HTML/CSS views.
+- **Vite and Tailwind CSS** manage and optimize the frontend assets.
+- **Electron** (`electron.cjs`) packages the application into a dedicated desktop window for direct use on a computer.
 
-Vite et Tailwind CSS assurent la gestion des ressources front-end.
-
-Electron (`electron.cjs`) encapsule l'application dans une fenêtre bureau dédiée pour une utilisation directe sur poste de travail.
-
-## Auteur
+## Author
 
 **Mohammed Amine Sidhoum**
